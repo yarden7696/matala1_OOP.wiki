@@ -2,7 +2,7 @@ Class Polynom represents an ArrayList of Monoms.
 
 More information about Polynom can be found - https://en.wikipedia.org/wiki/Polynomial
 
-This class include the functions : 
+This class include the methods : 
 
 * Polynom()                             
 * double area(double x0, double x1, double eps) 

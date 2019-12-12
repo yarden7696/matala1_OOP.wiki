@@ -30,4 +30,4 @@ The class include this methods:
 * The monom doesn’t receives chars except :  '-' ,  ' ^ ' , ' x '  , '.'  and chars from '0' to '9'.  
 * x cannot be replaced by another parameter . 
 * The function gets a simple monom. 
-**** The monom get the char ' ' (space) !
+* The monom get the char ' ' (space) !!!!

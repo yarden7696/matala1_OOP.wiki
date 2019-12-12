@@ -7,10 +7,10 @@ In this project we will implement a complex function class that will eventually 
  4 classes of the project are:
 
 
- *   Monon - 
+  Monon - 
 
->  Polynom -
+  Polynom -
 
-# ComplexFunction -
+  ComplexFunction -
 
-# Function_GUI - 
+  Function_GUI - 

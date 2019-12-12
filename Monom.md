@@ -5,14 +5,15 @@
  More information about Monom can be found-https://hu.wikipedia.org/wiki/Monom
 
 The class include this methods: 
-
-* Monom(double a, int b) - Defult constractor.                                              
-* Monom(Monom ot) - copy constractor.                                                    
+ // constractors: //
+* Monom(double a, int b) - constractor that get coefficient and power .                                              
+* Monom(Monom ot) - copy constractor. 
+* Monom(String s) -the function get String and build monom from it only if the string legal.                                       
 * double get_coefficient() - return the coefficient of this monom.                                               
 * int get_power() - return the power of this monom.                                                            
 * Monom derivative() - returns the derivative of this monom.                                                       
 * double f(double x) - Calculates the monom with the value x.
-* Monom(String s) -the function get String and build monom from it only if the string legal.   
+  _______________________________________________________________________________
 * add(Monom m) - add to monoms with the same powers. 
 * multipy(Monom d) - multiply to monoms.     
 * String toString() -return String that represent this monom.     

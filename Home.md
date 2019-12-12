@@ -1,3 +1,5 @@
+
+***
 Welcome to our project !
 
 This project was written by Cohen Yarden and Meir Rosenfeld.
@@ -14,3 +16,5 @@ In this project we will implement a complex function class that will eventually 
   ComplexFunction -
 
   Function_GUI - 
+
+***

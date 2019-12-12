@@ -5,7 +5,7 @@
  More information about Monom can be found-https://hu.wikipedia.org/wiki/Monom
 
 The class include this methods: 
- // constractors: //
+// constractors: //
 * Monom(double a, int b) - constractor that get coefficient and power .                                              
 * Monom(Monom ot) - copy constractor. 
 * Monom(String s) -the function get String and build monom from it only if the string legal.                                       
@@ -13,7 +13,6 @@ The class include this methods:
 * int get_power() - return the power of this monom.                                                            
 * Monom derivative() - returns the derivative of this monom.                                                       
 * double f(double x) - Calculates the monom with the value x.
-  _______________________________________________________________________________
 * add(Monom m) - add to monoms with the same powers. 
 * multipy(Monom d) - multiply to monoms.     
 * String toString() -return String that represent this monom.     
@@ -22,6 +21,7 @@ The class include this methods:
 * initFromString (String s)- become the monom string to an object function.
 * function copy() - create a new monom of this monom.
 
+  _____________________________________________________________________________________________________________
 
 ////////// End cases (Monom): //////////
 

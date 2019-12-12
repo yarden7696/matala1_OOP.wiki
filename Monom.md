@@ -31,5 +31,5 @@ The class include this methods:
 * The monom doesn’t receives chars except :  '-' ,  ' ^ ' , ' x '  , '.'  and chars from '0' to '9'.  
 * x cannot be replaced by another parameter . 
 * The function gets a simple monom. 
-* * The function doesn’t gets a sequence of  ' + ' like: "+5x^2"
+* The function doesn’t gets a sequence of  ' + ' like: "+5x^2"
 * The monom get the char ' ' (space) !!!!

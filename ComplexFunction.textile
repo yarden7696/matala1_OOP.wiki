@@ -1,0 +1,31 @@
+ComplexFunction class represents an operation, fuction left and function right.
+
+Functions left and right can be a Polynom type (see Polynom wiki), Monom type (see Monom wiki) or ComplexFunction themselfs.
+
+The operation can be: plus, mul, div, max, min, comp , none, Error.
+
+This class include the methods :
+
+* Constractors: (the main between them)
+for string operation, function left and function right.
+for operation type, function left and function right.
+for function.
+
+* double f(x) - gets x value and calculate according to the existing operation.
+
+* initFromString - gets string of function and return function.
+
+* copy() - create copy of this function
+
+* All methods of operations that gets function and add the selected operation (plus, mul, div, max, min, comp)
+
+* equals (Object) - compare between 2 Complex Functions and returns if they equals or not (we have problems with this method, see issue). 
+
+End cases:
+gets Polynom or Monom with spaces.
+doesn't accept Polynom like "+4x".
+equals - see issue.
+doesn't print 2 null functions.
+doesn't accept operation none on 2 functions or 2 null functions.
+operation none with one function return left.
+operation error will throw exception.

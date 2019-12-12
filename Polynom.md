@@ -1,4 +1,4 @@
-Class Polynom represents an ArrayList of Monoms. 
+Polynom class represents an ArrayList of Monoms. 
 
 More information about Polynom can be found - https://en.wikipedia.org/wiki/Polynomial
 

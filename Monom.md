@@ -5,7 +5,7 @@
  More information about Monom can be found-https://hu.wikipedia.org/wiki/Monom
 
 The class include this methods: 
-// constractors: //
+
 * Monom(double a, int b) - constractor that get coefficient and power .                                              
 * Monom(Monom ot) - copy constractor. 
 * Monom(String s) -the function get String and build monom from it only if the string legal.                                       
@@ -23,7 +23,7 @@ The class include this methods:
 
   _____________________________________________________________________________________________________________
 
-////////// End cases (Monom): //////////
+ End cases (Monom): 
 
 * The monom constructor get x (small) and not X (big). 
 * The monom is built of the shape ax^b. there isn’t * (multiply)  between a and x. 

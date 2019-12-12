@@ -1,4 +1,4 @@
-Functions_GUI class represents an ArrayList of functions.
+an ArrayList of functions.
 
 This class include the methods :
 
@@ -9,3 +9,4 @@ This class include the methods :
 __________________________________________________________________________________________________________________________
 
 Example of a graph- 
+![ציורImage](https://github.com/yarden7696/matala1_OOP/blob/master/%D7%A6%D7%99%D7%95%D7%A8.png)

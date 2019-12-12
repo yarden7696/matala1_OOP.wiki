@@ -7,9 +7,9 @@ The operation can be: plus, mul, div, max, min, comp , none, Error.
 This class include the methods :
 
 * Constractors: (the main of them)
-for string operation, function left and function right.
-for operation type, function left and function right.
-for function.
+-for string operation, function left and function right.
+-for operation type, function left and function right.
+-for function.
 
 * double f(x) - gets x value and calculate according to the existing operation.
 

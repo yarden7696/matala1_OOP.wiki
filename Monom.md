@@ -21,7 +21,7 @@ The class include this methods:
 * initFromString (String s)- become the monom string to an object function.
 * function copy() - create a new monom of this monom.
 
-**** End cases (Monom): 
+__ End cases (Monom): 
  The monom constructor get x (small) and not X (big). 
  The monom is built of the shape ax^b. there isn’t * (multiply)  between a and x. 
  The monom doesn’t perform arithmetic operations like: "11x+2", "1+1" , "10^3" , "2x^5-8". 

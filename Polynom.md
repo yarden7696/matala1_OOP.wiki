@@ -6,7 +6,7 @@ This class include the methods :
 
 * Polynom() - Defult constractor.                            
 * double area(double x0, double x1, double eps) - calculates the area of the Polynomial by using Riemann sum.
-Riemann's Integral:https://en.wikipedia.org/wiki/Riemann_integral
+Riemann's Integral:https://en.wikipedia.org/wiki/Riemann_integral.
 * Polynom(String s) - -the function get String and build polynom from it only if the string is legal.                    
 * Polynom_able derivative() - compute a new Polynom which is the derivative of this Polynom.
 * double f(double x) -Calculates the polynom with the value x.                     

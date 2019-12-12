@@ -18,3 +18,5 @@ In this project we will implement a complex function class that will eventually 
   Function_GUI - 
 
 ***
+
+![homeImage](https://github.com/yarden7696/matala1_OOP/blob/master/home.png)

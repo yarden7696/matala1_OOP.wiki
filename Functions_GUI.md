@@ -8,6 +8,5 @@ This class include the methods :
 * drawFunctions(String json_file) - This method draws in a GUI window the all graphs of functions that are in the collection, using the given json file.
 __________________________________________________________________________________________________________________________
 
-Example of a graph- 
-![ציורImage]
-(https://github.com/yarden7696/matala1_OOP/blob/master/%D7%A6%D7%99%D7%95%D7%A8.png)
+Example of a graph-
+![ציורImage] (https://github.com/yarden7696/matala1_OOP/blob/master/%D7%A6%D7%99%D7%95%D7%A8.png)

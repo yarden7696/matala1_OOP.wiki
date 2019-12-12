@@ -27,5 +27,5 @@ ________________________________________________________________________________
 End cases: 
 * The function gets a simple Polynom. 
 * The Polynom doesn’t accept: ( ) and  * . 
-* The function doesn’t gets a sequence of  ' + ' and  ' – ' like: "+5x^2+6x" , "-3x-5x^3+9" .
+* The function doesn’t gets a sequence of  ' + ' and  ' – ' like: "+5x^2+6x" , "--3x-5x^3+9" .
 * The Polynom get the char ' ' (space) !!!!
